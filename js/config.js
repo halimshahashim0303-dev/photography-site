@@ -6,7 +6,7 @@
 */
 window.SITE_CONFIG = {
   // Your name / studio name (shown in header, footer, about)
-  name: "Halim Shah",
+  name: "Halimsha",
 
   // Short headline shown on the front page
   tagline: "Photographs that feel like you.",
@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
   catalogUrl: "https://wa.me/c/46728590835",
 
   // About paragraph
-  about: "I'm Halim Shah, a photographer creating portraits, events and travel images. I work closely with each client to capture natural moments and clean, timeless frames.",
+  about: "I'm Halimsha, a photographer creating portraits, events and travel images. I work closely with each client to capture natural moments and clean, timeless frames.",
 
   // Packages. Set price to "" to hide it. "featured" highlights one card.
   packages: [
