@@ -31,29 +31,29 @@ window.SITE_CONFIG = {
   // Packages. Set price to "" to hide it. "featured" highlights one card.
   packages: [
     {
-      id: "portrait",
-      name: "Portrait",
-      price: "$150",
-      duration: "1 hour",
-      description: "A focused session for headshots, personal branding or a simple portrait refresh.",
-      features: ["Up to 1 location", "1 outfit", "20 edited photos", "Online gallery"],
+      id: "gallery20",
+      name: "Edited Photos 20",
+      price: "SEK 1,800",
+      duration: "",
+      description: "20 edited photos delivered as a digital gallery.",
+      features: ["20 edited photos", "Digital gallery"],
       featured: false
     },
     {
-      id: "couples",
-      name: "Couples & Family",
-      price: "$280",
-      duration: "2 hours",
-      description: "Relaxed, natural photos for couples, families and small groups.",
-      features: ["Up to 2 locations", "2 outfits", "40 edited photos", "Online gallery", "Print-ready files"],
+      id: "album25",
+      name: "Edited Photo 25",
+      price: "SEK 2,400",
+      duration: "",
+      description: "25 edited photos with a digital album and a short video.",
+      features: ["25 edited photos", "Digital album", "Short video (1-2 min)"],
       featured: true
     },
     {
       id: "event",
       name: "Event Coverage",
-      price: "$450",
+      price: "",
       duration: "4 hours",
-      description: "Birthdays, parties, small weddings and private events, shot as they happen.",
+      description: "Birthdays, parties, small weddings and private events, shot as they happen. Price to be confirmed.",
       features: ["Full event coverage", "60+ edited photos", "Fast turnaround", "Online gallery"],
       featured: false
     }
