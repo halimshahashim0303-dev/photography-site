@@ -31,13 +31,22 @@ window.SITE_CONFIG = {
   // Packages. Set price to "" to hide it. "featured" highlights one card.
   packages: [
     {
+      id: "gallery10",
+      name: "Edited Photos 10",
+      price: "SEK 1,000",
+      duration: "",
+      description: "10 edited photos delivered as a digital gallery.",
+      features: ["10 edited photos", "Digital gallery"],
+      featured: false
+    },
+    {
       id: "gallery20",
       name: "Edited Photos 20",
       price: "SEK 1,800",
       duration: "",
       description: "20 edited photos delivered as a digital gallery.",
       features: ["20 edited photos", "Digital gallery"],
-      featured: false
+      featured: true
     },
     {
       id: "album25",
@@ -46,15 +55,6 @@ window.SITE_CONFIG = {
       duration: "",
       description: "25 edited photos with a digital album and a short video.",
       features: ["25 edited photos", "Digital album", "Short video (1-2 min)"],
-      featured: true
-    },
-    {
-      id: "event",
-      name: "Event Coverage",
-      price: "",
-      duration: "4 hours",
-      description: "Birthdays, parties, small weddings and private events, shot as they happen. Price to be confirmed.",
-      features: ["Full event coverage", "60+ edited photos", "Fast turnaround", "Online gallery"],
       featured: false
     }
   ],
