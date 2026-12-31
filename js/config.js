@@ -73,6 +73,7 @@ window.SITE_CONFIG = {
     { src: "photos/06.jpg", alt: "Historic town hall at dusk", category: "Travel" },
     { src: "photos/07.jpg", alt: "Aerial view of a rushing waterfall", category: "Aerial" },
     { src: "photos/08.jpg", alt: "Aerial view of a river through pine forest", category: "Aerial" },
-    { src: "photos/09.jpg", alt: "Cobblestone street leading to a lake", category: "Travel" }
+    { src: "photos/09.jpg", alt: "Cobblestone street leading to a lake", category: "Travel" },
+    { src: "photos/10.jpg", alt: "Green Lamborghini parked on a coastal road", category: "Cars" }
   ]
 };
