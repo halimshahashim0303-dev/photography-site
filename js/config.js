@@ -15,7 +15,7 @@ window.SITE_CONFIG = {
   location: "City, Country",
 
   // Instagram profile URL and handle
-  instagram: "https://instagram.com/yourhandle",
+  instagram: "https://www.instagram.com/shutterl_ine/",
 
   // Contact details for booking requests
   email: "hello@example.com",
