@@ -59,11 +59,14 @@ window.SITE_CONFIG = {
   // Gallery photos. Put the image files in the photos/ folder.
   // category is used for the filter buttons.
   gallery: [
-    { src: "photos/01.jpg", alt: "Portrait in soft window light", category: "Portrait" },
-    { src: "photos/02.jpg", alt: "Couple walking at golden hour", category: "Couples" },
-    { src: "photos/03.jpg", alt: "Close-up editorial portrait", category: "Portrait" },
-    { src: "photos/04.jpg", alt: "Event guests laughing", category: "Events" },
-    { src: "photos/05.jpg", alt: "Family on a beach", category: "Couples" },
-    { src: "photos/06.jpg", alt: "Street portrait at night", category: "Portrait" }
+    { src: "photos/01.jpg", alt: "Seated portrait on a timber bench under warm lights", category: "Portrait" },
+    { src: "photos/02.jpg", alt: "Street portrait leaning against a brick building", category: "Portrait" },
+    { src: "photos/03.jpg", alt: "Horse carriage passing a historic palace", category: "Travel" },
+    { src: "photos/04.jpg", alt: "Singer performing on stage", category: "Events" },
+    { src: "photos/05.jpg", alt: "DJ performing at a shopping centre", category: "Events" },
+    { src: "photos/06.jpg", alt: "Historic town hall at dusk", category: "Travel" },
+    { src: "photos/07.jpg", alt: "Aerial view of a rushing waterfall", category: "Aerial" },
+    { src: "photos/08.jpg", alt: "Aerial view of a river through pine forest", category: "Aerial" },
+    { src: "photos/09.jpg", alt: "Cobblestone street leading to a lake", category: "Travel" }
   ]
 };
