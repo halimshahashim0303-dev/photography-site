@@ -19,6 +19,7 @@
   });
   $$("[data-ig]").forEach(function (a) { a.href = cfg.instagram; });
   $("#footer-email").href = "mailto:" + cfg.email;
+  $("#footer-catalog").href = cfg.catalogUrl;
   $("#year").textContent = new Date().getFullYear();
 
   // ---- Mobile menu ----

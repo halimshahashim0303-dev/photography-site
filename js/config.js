@@ -20,7 +20,10 @@ window.SITE_CONFIG = {
   // Contact details for booking requests
   email: "hello@example.com",
   // WhatsApp number with country code, digits only (e.g. "15551234567")
-  whatsapp: "10000000000",
+  whatsapp: "46728590835",
+
+  // WhatsApp catalog link, shown next to the booking buttons and in the footer
+  catalogUrl: "https://wa.me/c/46728590835",
 
   // About paragraph
   about: "Write a short paragraph about yourself, your style and how you like to work with clients. Keep it personal and honest.",
