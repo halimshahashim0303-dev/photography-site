@@ -5,7 +5,10 @@
   ======================================================
 */
 window.SITE_CONFIG = {
-  // Your name / studio name (shown in header, footer, about)
+  // Site brand, shown in the header and footer
+  brand: "Shutterline",
+
+  // Your name, shown in the About section and bio
   name: "Halimsha",
 
   // Short headline shown on the front page
